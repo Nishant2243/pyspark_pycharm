@@ -1,0 +1,6 @@
+sale_id,order_id,product,quantity,price
+1001,101,Laptop,1,800
+1002,101,Mouse,2,20
+1003,102,Keyboard,1,50
+1004,103,Monitor,1,300
+1005,105,Printer,1,200

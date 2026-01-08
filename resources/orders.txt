@@ -1,0 +1,4 @@
+order_id,customer_id,order_date,amount,status
+101,1,2024-01-10,250.50,Completed
+102,2,2024-01-11,99.99,Pending
+103,1,2024-01-12,540.00,Shipped
